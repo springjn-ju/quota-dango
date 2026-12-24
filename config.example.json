@@ -1,0 +1,14 @@
+{
+  "account_name": "我的 Plus",
+  "codex_executable": "",
+  "codex_home": "",
+  "interval_seconds": 300,
+  "history_interval_minutes": 5,
+  "history_retention_days": 30,
+  "stale_after_minutes": 15,
+  "task_read_tolerance_seconds": 60,
+  "feishu": {
+    "app_id": "",
+    "base": ""
+  }
+}
